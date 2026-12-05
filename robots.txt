@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://perruqueriaagueda.vilanovailageltru.info/sitemap.xml
+Sitemap: https://perruqueria-agueda.vilanovailageltru.info/sitemap.xml
